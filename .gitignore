@@ -1,0 +1,34 @@
+# ---- demo folder (root only) ----
+/demo/
+
+# ---- design source files ----
+*.psd
+*.psb
+*.ai
+*.eps
+*.indd
+*.xd
+*.sketch
+*.fig
+*.afdesign
+*.afphoto
+*.afpub
+
+# 3D / CAD (optional but common in design workflows)
+*.blend
+*.fbx
+*.obj
+*.stl
+*.dwg
+*.dxf
+
+# Design exports / assets (optional; uncomment if you also want to ignore them)
+# *.svg
+# *.pdf
+
+# ---- misc design-related temp/cache ----
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
